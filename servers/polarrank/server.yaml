@@ -1,0 +1,23 @@
+name: polarrank
+type: remote
+dynamic:
+  tools: true
+meta:
+  category: productivity
+  tags:
+    - productivity
+    - seo
+    - marketing
+    - ai-visibility
+    - remote
+about:
+  title: Polar Rank
+  description: See which buyer questions ChatGPT, Gemini and Perplexity answer with a competitor, then write, approve and publish the articles that get your site named
+  icon: https://polarrank.ai/icon-512.png
+remote:
+  transport_type: streamable-http
+  url: https://polarrank.ai/api/mcp
+oauth:
+  - provider: polarrank
+    secret: polarrank.personal_access_token
+    env: POLARRANK_PERSONAL_ACCESS_TOKEN
